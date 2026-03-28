@@ -1,0 +1,13 @@
+{
+  "name": "kenganauto-main",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=frontend",
+    "start": "node backend/index.js"
+  }
+}
